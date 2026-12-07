@@ -8,6 +8,19 @@
   <div class="showcase-item showcase-item--paper">
     <div class="showcase-media showcase-media--paper">
       <div class="showcase-badge">arXiv</div>
+      <img src="{{ '/images/vicol.jpg' | relative_url }}" alt="ViCoL paper figure">
+    </div>
+    <div class="showcase-content">
+      <div class="showcase-title">The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences</div>
+      <div class="showcase-subtitle"><strong>Tuan Van Vo</strong>, Anamika J H, Ian Reid.</div>
+      <div class="showcase-meta">arXiv preprint.</div>
+      <div class="showcase-links"><a href="https://arxiv.org/abs/2612.05956"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://vovantuan1999a.github.io/vicol-project/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a></div>
+    </div>
+  </div>
+
+  <div class="showcase-item showcase-item--paper">
+    <div class="showcase-media showcase-media--paper">
+      <div class="showcase-badge">arXiv</div>
       <img src="{{ '/images/w2act.png' | relative_url }}" alt="World2Act paper figure">
     </div>
     <div class="showcase-content">
