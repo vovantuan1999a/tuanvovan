@@ -112,7 +112,7 @@
       <div class="showcase-title">Open-Vocabulary Affordance Detection using Knowledge Distillation and Text-Point Correlation</div>
       <div class="showcase-subtitle"><strong>Tuan Van Vo</strong>, Minh Nhat Vu, Baoru Huang, Toan Nguyen, Ngan Le, Thieu Vo, Anh Nguyen.</div>
       <div class="showcase-meta"><span class="news-venue">ICRA 2024</span>, <span class="news-venue">Oral Presentation</span>.</div>
-      <div class="showcase-links"><a href="https://arxiv.org/abs/2309.10932"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://github.com/Fsoft-AIC/Open-Vocabulary-Affordance-Detection-using-Knowledge-Distillation-and-Text-Point-Correlation"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+      <div class="showcase-links"><a href="https://arxiv.org/abs/2309.10932"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a></div>
     </div>
   </div>
 
