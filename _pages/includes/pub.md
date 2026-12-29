@@ -85,7 +85,7 @@
       <div class="showcase-title">Autonomous Catheterization with Open-source Simulator and Expert Trajectory</div>
       <div class="showcase-subtitle">Tudor Jianu, Baoru Huang, <strong>Tuan Van Vo</strong>, Minh Nhat Vu, Jingxuan Kang, Hoan Nguyen, Olatunji Omisore, Pierre Berthet-Rayne, Sebastiano Fichera, Anh Nguyen.</div>
       <div class="showcase-meta"><span class="news-venue">Handbook of Robotic and Image-Guided Surgery</span>, 2026.</div>
-      <div class="showcase-links"><a href="https://arxiv.org/abs/2401.09059"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://github.com/airvlab/cathsim"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+      <div class="showcase-links"><a href="https://arxiv.org/abs/2401.09059"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a></div>
     </div>
   </div>
 
@@ -99,7 +99,7 @@
       <div class="showcase-subtitle">Sy-Tuyen Ho*, <strong>Tuan Van Vo*</strong>, Somayeh Ebrahimkhani*, Ngai-Man Cheung.</div>
       <div class="showcase-meta"><span class="news-venue">NeurIPS 2024</span>.</div>
       <div class="showcase-note showcase-note--accent">(*) First Authors, Equal Contribution.</div>
-      <div class="showcase-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/9952369f49ecc064d169fe6612cbf204-Paper-Conference.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://hosytuyen.github.io/projects/OoD-ViT-NAS/index.html"><i class="fas fa-globe" aria-hidden="true"></i> Project</a> <a href="https://huggingface.co/datasets/hosytuyen/OoD-ViT-NAS"><span aria-hidden="true">🤗</span> Dataset</a> <a href="https://github.com/vovantuan1999a/OoD-ViT-NAS"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+      <div class="showcase-links"><a href="https://proceedings.neurips.cc/paper_files/paper/2024/file/9952369f49ecc064d169fe6612cbf204-Paper-Conference.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://hosytuyen.github.io/projects/OoD-ViT-NAS/index.html"><i class="fas fa-globe" aria-hidden="true"></i> Project</a> <a href="https://huggingface.co/datasets/hosytuyen/OoD-ViT-NAS"><span aria-hidden="true">🤗</span> Dataset</a></div>
     </div>
   </div>
 
@@ -125,7 +125,7 @@
       <div class="showcase-title">Language-Conditioned Affordance-Pose Detection in 3D Point Clouds</div>
       <div class="showcase-subtitle">Toan Nguyen, Minh Nhat Vu, Baoru Huang, <strong>Tuan Van Vo</strong>, Thuy Tuong Vy Truong, Ngan Le, Thieu Vo, Hoai Bac Le, Anh Nguyen.</div>
       <div class="showcase-meta"><span class="news-venue">ICRA 2024</span>, <span class="news-venue">Oral Presentation</span>.</div>
-      <div class="showcase-links"><a href="https://arxiv.org/abs/2309.10911"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://github.com/Fsoft-AIC/Language-Conditioned-Affordance-Pose-Detection-in-3D-Point-Clouds"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+      <div class="showcase-links"><a href="https://arxiv.org/abs/2309.10911"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a></div>
     </div>
   </div>
 
@@ -152,7 +152,7 @@
       <div class="showcase-subtitle">Nam Phuong Nguyen*, <strong>Tuan Van Vo*</strong>, Soan T. M. Duong, Chanh D. Tr. Nguyen, Trung Bui, Steven Q. H. Truong.</div>
       <div class="showcase-meta"><span class="news-venue">BMVC 2022</span>.</div>
       <div class="showcase-note showcase-note--accent">(*) First Authors, Equal Contribution.</div>
-      <div class="showcase-links"><a href="https://bmvc2022.mpi-inf.mpg.de/0725.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://github.com/VinBrainJSC/DualConsistency_Mutil-CL"><i class="fab fa-github" aria-hidden="true"></i> Code</a></div>
+      <div class="showcase-links"><a href="https://bmvc2022.mpi-inf.mpg.de/0725.pdf"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a></div>
     </div>
   </div>
 </div>
