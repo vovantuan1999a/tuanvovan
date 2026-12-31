@@ -32,19 +32,13 @@
 <h2>Research</h2>
 
 <p>
-  My research interests lie at the intersection of robotics, computer vision, and multimodal learning, with a particular focus on embodied AI, vision-language-action models, multimodal reasoning,
-  world models, robotic manipulation, and open-vocabulary perception.
-</p>
-
-<p>
-  More broadly, I hope to build intelligent agents that can perceive, reason, and act robustly in the physical world.
+  My research lies at the intersection of robotics, computer vision, and multimodal learning.
+  I aim to build embodied agents that can perceive, reason, and act robustly in the physical world.
 </p>
 
 <p class="intro-highlight">
-  <span class="intro-highlight__lead">I am also actively seeking research internship opportunities</span> in embodied AI, embodied spatial reasoning, spatial intelligence,
-  vision-language-action and vision-language models, multimodal reasoning, world models, and robot planning and perception,
-  where I deeply hope to contribute my experience in both research and production-scale AI systems.
-  Please contact me if you have any opportunities.
+  <span class="intro-highlight__lead">I am actively seeking research internship opportunities</span> in embodied AI, robot learning, and multimodal foundation models.
+  Please feel free to contact me.
 </p>
 
 <div class="personal-note">
