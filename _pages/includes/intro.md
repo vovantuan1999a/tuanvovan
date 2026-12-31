@@ -12,11 +12,7 @@
 </p>
 
 <p>
-  I was also an AI Research Resident at FPT Software AI Center.
-</p>
-
-<p>
-  I also have several years of industry experience in AI, computer vision, and robotics, having worked at well-known AI and robotics tech companies in Vietnam, including VinRobotics, MoMo <span class="inline-accent" style="color:#2f78b7;font-weight:600;">(a tech unicorn)</span>, VinBrain <span class="inline-accent" style="color:#2f78b7;font-weight:600;">(acquired by NVIDIA)</span>, and FPT Software.
+  I was also an AI Research Resident at FPT Software AI Center. I also have several years of industry experience in AI, computer vision, and robotics, having worked at well-known AI and robotics tech companies in Vietnam, including VinRobotics, MoMo <span class="inline-accent" style="color:#2f78b7;font-weight:600;">(a tech unicorn)</span>, VinBrain <span class="inline-accent" style="color:#2f78b7;font-weight:600;">(acquired by NVIDIA)</span>, and FPT Software.
 </p>
 
 <p>
