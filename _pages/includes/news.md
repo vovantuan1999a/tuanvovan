@@ -3,7 +3,7 @@
 <div class="news-list">
   <div class="news-item">
     <div class="news-date">Dec, 2026</div>
-    <div class="news-text">One paper released on arXiv.</div>
+    <div class="news-text">One paper released on arXiv. (ViCoL)</div>
   </div>
 
   <div class="news-item">
@@ -18,12 +18,12 @@
 
   <div class="news-item">
     <div class="news-date">Apr, 2026</div>
-    <div class="news-text">One paper released on arXiv.</div>
+    <div class="news-text">One paper released on arXiv. (World2Act)</div>
   </div>
 
   <div class="news-item">
     <div class="news-date">Apr, 2026</div>
-    <div class="news-text">One paper released on arXiv.</div>
+    <div class="news-text">One paper released on arXiv. (ReFineVLA)</div>
   </div>
 
   <div class="news-item">
