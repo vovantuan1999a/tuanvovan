@@ -2,8 +2,38 @@
 
 <div class="news-list">
   <div class="news-item">
+    <div class="news-date">Dec, 2026</div>
+    <div class="news-text">One paper released on arXiv.</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Apr, 2026</div>
+    <div class="news-text">One patent application published (<span class="news-venue">WO2026071978A1</span>), joint with A*STAR and SUTD.</div>
+  </div>
+
+  <div class="news-item">
     <div class="news-date">Apr, 2026</div>
     <div class="news-text">One paper accepted to <span class="news-venue">CVPR 2026 Workshop on Multimodal Foundation Models</span>.</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Apr, 2026</div>
+    <div class="news-text">One paper released on arXiv.</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Apr, 2026</div>
+    <div class="news-text">One paper released on arXiv.</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Jan, 2026</div>
+    <div class="news-text">One book chapter published in <span class="news-venue">Handbook of Robotic and Image-Guided Surgery</span>.</div>
+  </div>
+
+  <div class="news-item">
+    <div class="news-date">Sep, 2025</div>
+    <div class="news-text">Started my PhD in Computer Vision at <a href="https://mbzuai.ac.ae/">MBZUAI</a>.</div>
   </div>
 
   <div class="news-item">
