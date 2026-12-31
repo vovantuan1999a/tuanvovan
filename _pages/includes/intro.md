@@ -12,10 +12,7 @@
 </p>
 
 <p>
-  I was also an AI Research Resident at FPT Software AI Center under the supervision of
-  <a href="https://scholar.google.com/citations?user=CM2qJSoAAAAJ&hl=en">Prof. Thieu N. Vo</a>,
-  <a href="https://scholar.google.com/citations?user=unbPvWAAAAAJ&hl=zh-CN">Prof. Baoru Huang</a>, and
-  <a href="https://scholar.google.com/citations?user=gEbaF0sAAAAJ&hl=en">Prof. Anh Nguyen</a>.
+  I was also an AI Research Resident at FPT Software AI Center.
 </p>
 
 <p>

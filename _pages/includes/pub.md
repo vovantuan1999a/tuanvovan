@@ -44,20 +44,6 @@
       <div class="showcase-links"><a href="https://arxiv.org/abs/2604.17800"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a></div>
     </div>
   </div>
-
-  <div class="showcase-item showcase-item--paper">
-    <div class="showcase-media showcase-media--paper">
-      <div class="showcase-badge">arXiv</div>
-      <img src="{{ '/images/TMI.png' | relative_url }}" alt="CathAction paper figure">
-    </div>
-    <div class="showcase-content">
-      <div class="showcase-title">CathAction: A Benchmark for Endovascular Intervention Understanding</div>
-      <div class="showcase-subtitle">Baoru Huang*, <strong>Tuan Van Vo*</strong>, Chayun Kongtongvattana, Anh Nguyen.</div>
-      <div class="showcase-meta">arXiv preprint.</div>
-      <div class="showcase-note showcase-note--accent">(*) First Authors, Equal Contribution.</div>
-      <div class="showcase-links"><a href="https://arxiv.org/abs/2408.13126"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a> <a href="https://airvlab.github.io/cathaction/"><i class="fas fa-globe" aria-hidden="true"></i> Project</a></div>
-    </div>
-  </div>
 </div>
 
 <h3 class="publication-group-title">Accepted / Published</h3>

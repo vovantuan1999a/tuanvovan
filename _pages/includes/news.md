@@ -42,11 +42,6 @@
   </div>
 
   <div class="news-item">
-    <div class="news-date">Aug, 2024</div>
-    <div class="news-text">One paper released on arXiv: <a href="https://arxiv.org/abs/2408.13126">CathAction: A Benchmark for Endovascular Intervention Understanding</a>.</div>
-  </div>
-
-  <div class="news-item">
     <div class="news-date">Jul, 2024</div>
     <div class="news-text">One paper accepted to <span class="news-venue">IROS 2024</span>: <a href="https://arxiv.org/abs/2407.19877">Language-driven Grasp Detection with Mask-guided Attention</a>.</div>
   </div>
